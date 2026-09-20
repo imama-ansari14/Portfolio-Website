@@ -53,7 +53,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14",
   },
   {
-    id: "04",
+    id: "05",
     title: "Nikkahly Marriage Bearue ",
     category: "Web Development",
     desc: "Nikkahly marriage bearue Private client management system",
@@ -63,7 +63,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14",
   },
   {
-    id: "05",
+    id: "06",
     title: "Ice And Spice",
     category: "Web Development",
     desc: "Restaurant website with vibrant design, menu showcase and contact form.",
@@ -73,7 +73,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14",
   },
   {
-    id: "06",
+    id: "07",
     title: "Tevily Travel",
     category: "Web Design",
     desc: "Travel and tour landing page with rich UI and destination showcases.",
@@ -83,7 +83,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14/TEVILY_Travel-and-Tour.git",
   },
   {
-    id: "07",
+    id: "08",
     title: "Aimers Academy",
     category: "Web Development",
     desc: "Educational platform with course listings, user authentication and admin dashboard.",
