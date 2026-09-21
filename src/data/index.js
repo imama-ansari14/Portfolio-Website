@@ -93,7 +93,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14",
   },
   {
-    id: "08",
+    id: "09",
     title: "Ramdan Counter & Calender",
     category: "API & Functionality",
     desc: "",
@@ -103,7 +103,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14",
   },
   {
-    id: "09",
+    id: "10",
     title: "Bistro Bliss",
     category: "Web Design",
     desc: "Food-themed restaurant website with modern layout and full menu UI.",
@@ -113,7 +113,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14",
   },
   {
-    id: "10",
+    id: "11",
     title: "Dynamic Survey Form",
     category: "Functionality",
     desc: "Interactive survey form with dynamic questions and responsive design.",
@@ -123,7 +123,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14/CodeAlpha_Projects.git",
   },
   {
-    id: "11",
+    id: "12",
     title: "Postagram",
     category: "Functionality",
     desc: "Blog Post platform with user authentication, post creation and dynamic content display.",
@@ -133,7 +133,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14/CodeAlpha_Projects.git",
   },
   {
-    id: "12",
+    id: "13",
     title: "Basic Calculator",
     category: "Functionality",
     desc: "Sleek calculator with full arithmetic logic and glowmode dark UI.",
