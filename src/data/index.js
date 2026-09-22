@@ -42,19 +42,19 @@ export const PROJECTS = [
     live: "https://real-estate-design-rho.vercel.app/",
     github: "https://github.com/imama-ansari14",
   },
-   {
+  {
     id: "04",
     title: "Nikkahly Marriage Bearue",
     category: "Web Development",
     desc: "Nikkahly marriage bearue Private client management system",
-    tags: ["React JS", "MongoDb", "Tailwind"],
+    tags: ["React JS", "tailwind"],
     img: GlobalTradingHouse,
     live: "https://nikkahly-marrige-bearue.vercel.app/",
     github: "https://github.com/imama-ansari14",
   },
   {
     id: "05",
-    title: "Nikkahly Marriage Bearue ",
+    title: "Nikkahly Admin Portal",
     category: "Web Development",
     desc: "Nikkahly marriage bearue Private client management system",
     tags: ["React JS", "MongoDb", "Tailwind"],
