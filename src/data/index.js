@@ -9,6 +9,7 @@ import SurveyForm from "../assets/Work/SurveyForm.png";
 import Postagram from "../assets/Work/postagram.png";
 import GlobalTradingHouse from "../assets/Work/Global-Trading.png";
 import Antra from "../assets/Work/Antra.png";
+import NikkahlyAdmin from "../assets/Work/Nikkahly-admin.png";
 
 export const PROJECTS = [
   {
@@ -48,7 +49,7 @@ export const PROJECTS = [
     category: "Web Development",
     desc: "Nikkahly marriage bearue Private client management system",
     tags: ["React JS", "tailwind"],
-    img: GlobalTradingHouse,
+    img:GlobalTradingHouse ,
     live: "https://nikkahly-marrige-bearue.vercel.app/",
     github: "https://github.com/imama-ansari14",
   },
@@ -58,7 +59,7 @@ export const PROJECTS = [
     category: "Web Development",
     desc: "Nikkahly marriage bearue Private client management system",
     tags: ["React JS", "MongoDb", "Tailwind"],
-    img: GlobalTradingHouse,
+    img: NikkahlyAdmin,
     live: "https://nikkahly-marrige-bearue.vercel.app/",
     github: "https://github.com/imama-ansari14",
   },
