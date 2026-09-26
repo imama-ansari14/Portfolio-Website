@@ -50,8 +50,8 @@ export const PROJECTS = [
     desc: "Nikkahly marriage bearue bold design, a user-friendly interface and smooth animations",
     tags: ["React JS", "tailwind"],
     img: GlobalTradingHouse,
-    live: "https://nikkahly-marrige-bearue.vercel.app/",
-    github: "https://github.com/imama-ansari14",
+    live: "https://nikkah-ly.vercel.app/",
+    github: "https://github.com/imama-ansari14/Nikkahly-Public.git",
   },
   {
     id: "05",
