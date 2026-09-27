@@ -41,7 +41,7 @@ export const PROJECTS = [
     tags: ["React JS", "Tailwind", "GSAP"],
     img: Antra,
     live: "https://real-estate-design-rho.vercel.app/",
-    github: "https://github.com/imama-ansari14",
+    github: "https://github.com/imama-ansari14/Antra-real-estate.git",
   },
   {
     id: "04",
