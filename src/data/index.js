@@ -61,7 +61,7 @@ export const PROJECTS = [
     tags: ["React JS", "MongoDb", "Tailwind"],
     img: NikkahlyAdmin,
     live: "https://nikkahly-marrige-bearue.vercel.app/",
-    github: "https://github.com/imama-ansari14",
+    github: "https://github.com/imama-ansari14/Nikkahly-Admin-Dashboard.git",
   },
   {
     id: "06",
