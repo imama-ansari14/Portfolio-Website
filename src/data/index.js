@@ -12,8 +12,18 @@ import Antra from "../assets/Work/Antra.png";
 import NikkahlyAdmin from "../assets/Work/Nikkahly-admin.png";
 
 export const PROJECTS = [
-  {
+   {
     id: "01",
+    title: "Antra",
+    category: "Web Development",
+    desc: "Antra is a modern web application that display interior design with a user-friendly interface and smooth animations.",
+    tags: ["React JS", "Tailwind", "GSAP"],
+    img: Antra,
+    live: "https://real-estate-design-rho.vercel.app/",
+    github: "https://github.com/imama-ansari14/Antra-real-estate.git",
+  },
+  {
+    id: "02",
     featured: true,
     title: "Quran Sabaq Platform",
     category: "Web Development",
