@@ -14,10 +14,10 @@ import NikkahlyAdmin from "../assets/Work/Nikkahly-admin.png";
 export const PROJECTS = [
    {
     id: "01",
-    title: "Antra",
+    title: "Maison",
     category: "Web Development",
-    desc: "Antra is a modern web application that display interior design with a user-friendly interface and smooth animations.",
-    tags: ["React JS", "Tailwind", "GSAP"],
+    desc: "",
+    tags: ["next JS", "Crow (C++ Framework)", "tailwind"],
     img: Antra,
     live: "https://real-estate-design-rho.vercel.app/",
     github: "https://github.com/imama-ansari14/Antra-real-estate.git",
