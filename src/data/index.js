@@ -16,11 +16,11 @@ export const PROJECTS = [
     id: "01",
     title: "Maison",
     category: "Web Development",
-    desc: "",
+    desc: "It is a university presentation project,It allows customers to explore the menu, search dishes, place orders, calculate bills, and generate receipts.",
     tags: ["next JS", "Crow (C++ Framework)", "tailwind"],
     img: Antra,
     live: "https://real-estate-design-rho.vercel.app/",
-    github: "https://github.com/imama-ansari14/Antra-real-estate.git",
+    github: "https://github.com/imama-ansari14/restaurant-management-system-DUET.git",
   },
   {
     id: "02",
