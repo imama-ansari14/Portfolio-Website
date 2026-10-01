@@ -12,7 +12,7 @@ import Antra from "../assets/Work/Antra.png";
 import NikkahlyAdmin from "../assets/Work/Nikkahly-admin.png";
 
 export const PROJECTS = [
-   {
+  {
     id: "01",
     title: "Maison",
     category: "Web Development",
@@ -20,7 +20,8 @@ export const PROJECTS = [
     tags: ["next JS", "Crow (C++ Framework)", "tailwind"],
     img: Antra,
     live: "https://real-estate-design-rho.vercel.app/",
-    github: "https://github.com/imama-ansari14/restaurant-management-system-DUET.git",
+    github:
+      "https://github.com/imama-ansari14/restaurant-management-system-DUET.git",
   },
   {
     id: "02",
