@@ -10,19 +10,9 @@ import Postagram from "../assets/Work/postagram.png";
 import GlobalTradingHouse from "../assets/Work/Global-Trading.png";
 import Antra from "../assets/Work/Antra.png";
 import NikkahlyAdmin from "../assets/Work/Nikkahly-admin.png";
+import Maison from "../assets/Work/maison.png";
 
 export const PROJECTS = [
-  {
-    id: "01",
-    title: "Maison",
-    category: "Web Development",
-    desc: "It is a university presentation project,It allows customers to explore the menu, search dishes, place orders, calculate bills, and generate receipts.",
-    tags: ["next JS", "Crow (C++ Framework)", "tailwind"],
-    img: Antra,
-    live: "https://real-estate-design-rho.vercel.app/",
-    github:
-      "https://github.com/imama-ansari14/restaurant-management-system-DUET.git",
-  },
   {
     id: "02",
     featured: true,
@@ -33,6 +23,17 @@ export const PROJECTS = [
     img: QuranSabaq,
     live: "https://quransabaq.com/",
     github: "https://github.com/imama-ansari14",
+  },
+  {
+    id: "01",
+    title: "Maison",
+    category: "Web Development",
+    desc: "It is a university presentation project,It allows customers to explore the menu, search dishes, place orders, calculate bills, and generate receipts.",
+    tags: ["next JS", "Crow (C++ Framework)", "tailwind"],
+    img: Maison,
+    live: "https://real-estate-design-rho.vercel.app/",
+    github:
+      "https://github.com/imama-ansari14/restaurant-management-system-DUET.git",
   },
   {
     id: "02",
