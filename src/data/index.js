@@ -14,7 +14,7 @@ import Maison from "../assets/Work/maison.png";
 
 export const PROJECTS = [
   {
-    id: "02",
+    id: "01",
     featured: true,
     title: "Quran Sabaq Platform",
     category: "Web Development",
@@ -25,7 +25,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14",
   },
   {
-    id: "01",
+    id: "02",
     title: "Maison",
     category: "Web Development",
     desc: "It is a university presentation project,It allows customers to explore the menu, search dishes, place orders, calculate bills, and generate receipts.",
@@ -36,7 +36,7 @@ export const PROJECTS = [
       "https://github.com/imama-ansari14/restaurant-management-system-DUET.git",
   },
   {
-    id: "02",
+    id: "03",
     title: "Global Trading House",
     category: "Web Development",
     desc: "Modern wholesale inventory platform for connecting international buyers with bulk US retail inventory.",
@@ -46,7 +46,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14",
   },
   {
-    id: "03",
+    id: "04",
     title: "Antra",
     category: "Web Development",
     desc: "Antra is a modern web application that display interior design with a user-friendly interface and smooth animations.",
@@ -56,7 +56,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14/Antra-real-estate.git",
   },
   {
-    id: "04",
+    id: "05",
     title: "Nikkahly Marriage Bearue",
     category: "Web Development",
     desc: "Nikkahly marriage bearue bold design, a user-friendly interface and smooth animations",
@@ -66,7 +66,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14/Nikkahly-Public.git",
   },
   {
-    id: "05",
+    id: "06",
     title: "Nikkahly Admin Portal",
     category: "Web Development",
     desc: "Nikkahly marriage bearue Private client management system",
