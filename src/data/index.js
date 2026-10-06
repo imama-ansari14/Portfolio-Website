@@ -76,7 +76,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14/Nikkahly-Admin-Dashboard.git",
   },
   {
-    id: "06",
+    id: "07",
     title: "Ice And Spice",
     category: "Web Development",
     desc: "Restaurant website with vibrant design, menu showcase and contact form.",
@@ -86,7 +86,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14",
   },
   {
-    id: "07",
+    id: "08",
     title: "Tevily Travel",
     category: "Web Design",
     desc: "Travel and tour landing page with rich UI and destination showcases.",
@@ -96,7 +96,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14/TEVILY_Travel-and-Tour.git",
   },
   {
-    id: "08",
+    id: "09",
     title: "Aimers Academy",
     category: "Web Development",
     desc: "Educational platform with course listings, user authentication and admin dashboard.",
@@ -106,7 +106,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14",
   },
   {
-    id: "09",
+    id: "10",
     title: "Ramdan Counter & Calender",
     category: "API & Functionality",
     desc: "",
@@ -116,7 +116,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14",
   },
   {
-    id: "10",
+    id: "11",
     title: "Bistro Bliss",
     category: "Web Design",
     desc: "Food-themed restaurant website with modern layout and full menu UI.",
@@ -126,7 +126,7 @@ export const PROJECTS = [
     github: "https://github.com/imama-ansari14",
   },
   {
-    id: "11",
+    id: "12",
     title: "Dynamic Survey Form",
     category: "Functionality",
     desc: "Interactive survey form with dynamic questions and responsive design.",
