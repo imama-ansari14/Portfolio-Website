@@ -4,7 +4,6 @@ import IceAndSpice from "../assets/Work/ice-and-spice.png";
 import QuranSabaq from "../assets/Work/Quran-Sabaq.png";
 import AimersAcademy from "../assets/Work/Aimers-Academy.png";
 import ramdanCounter from "../assets/Work/Ramadan-Counter.png";
-import calculator from "../assets/Work/calc-project.png";
 import SurveyForm from "../assets/Work/SurveyForm.png";
 import Postagram from "../assets/Work/postagram.png";
 import GlobalTradingHouse from "../assets/Work/Global-Trading.png";
