@@ -8,6 +8,7 @@ import SurveyForm from "../assets/Work/SurveyForm.png";
 import Postagram from "../assets/Work/postagram.png";
 import GlobalTradingHouse from "../assets/Work/Global-Trading.png";
 import Antra from "../assets/Work/Antra.png";
+import Nikkahly from "../assets/Work/nikkahly.png"
 import NikkahlyAdmin from "../assets/Work/Nikkahly-admin.png";
 import Maison from "../assets/Work/maison.png";
 
@@ -60,7 +61,7 @@ export const PROJECTS = [
     category: "Web Development",
     desc: "Nikkahly marriage bearue bold design, a user-friendly interface and smooth animations",
     tags: ["React JS", "tailwind"],
-    img: GlobalTradingHouse,
+    img: Nikkahly,
     live: "https://nikkah-ly.vercel.app/",
     github: "https://github.com/imama-ansari14/Nikkahly-Public.git",
   },
