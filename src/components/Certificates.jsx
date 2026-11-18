@@ -43,7 +43,7 @@ export default function CertificatesSection() {
       ...originalCertificates,
       ...originalCertificates,
     ],
-    []
+    [],
   );
 
   const totalOriginal = originalCertificates.length;
@@ -99,7 +99,7 @@ export default function CertificatesSection() {
       });
       setCurrentIndex(index);
     },
-    [cardWidth, totalOriginal]
+    [cardWidth, totalOriginal],
   );
 
   // Initialize position on first load
@@ -134,7 +134,7 @@ export default function CertificatesSection() {
         duration: AUTOPLAY_DELAY / 1000,
         ease: "none",
         transformOrigin: "left",
-      }
+      },
     );
   }, [currentIndex, isPaused]);
 
@@ -143,12 +143,12 @@ export default function CertificatesSection() {
     gsap.fromTo(
       headingRef.current,
       { y: -30, opacity: 0 },
-      { y: 0, opacity: 1, duration: 0.8 }
+      { y: 0, opacity: 1, duration: 0.8 },
     );
     gsap.fromTo(
       trackRef.current,
       { opacity: 0 },
-      { opacity: 1, duration: 1, delay: 0.3 }
+      { opacity: 1, duration: 1, delay: 0.3 },
     );
   }, []);
 
