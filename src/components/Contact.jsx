@@ -91,7 +91,7 @@ export default function ContactSection() {
             start: "top 75%",
             toggleActions: "play none none none",
           },
-        }
+        },
       );
 
       // Right panel — slide in from right
@@ -109,7 +109,7 @@ export default function ContactSection() {
             start: "top 75%",
             toggleActions: "play none none none",
           },
-        }
+        },
       );
 
       // Info items — stagger up
@@ -128,7 +128,7 @@ export default function ContactSection() {
             start: "top 75%",
             toggleActions: "play none none none",
           },
-        }
+        },
       );
 
       // Form labels — stagger
@@ -147,7 +147,7 @@ export default function ContactSection() {
             start: "top 75%",
             toggleActions: "play none none none",
           },
-        }
+        },
       );
     }, sectionRef);
 
@@ -163,7 +163,7 @@ export default function ContactSection() {
     gsap.fromTo(
       e.currentTarget.querySelector("button[type='submit']"),
       { scale: 0.97 },
-      { scale: 1, duration: 0.3, ease: "elastic.out(1, 0.5)" }
+      { scale: 1, duration: 0.3, ease: "elastic.out(1, 0.5)" },
     );
 
     try {
@@ -189,7 +189,7 @@ export default function ContactSection() {
             ease: "power2.out",
             yoyo: true,
             repeat: 1,
-          }
+          },
         );
       } else {
         setStatus("error");
