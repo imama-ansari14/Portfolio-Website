@@ -81,7 +81,7 @@ const TechStack = () => {
               end: "top top",
               scrub: true,
             },
-          }
+          },
         );
 
         // Motion Path Logic
@@ -118,7 +118,7 @@ const TechStack = () => {
 
       return () => mm.revert();
     },
-    { scope: sectionRef }
+    { scope: sectionRef },
   );
 
   return (
