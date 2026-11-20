@@ -42,7 +42,7 @@ const About = () => {
         },
       });
     },
-    { scope: containerRef }
+    { scope: containerRef },
   );
 
   return (
