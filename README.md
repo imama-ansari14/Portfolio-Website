@@ -86,22 +86,12 @@ Everything is in one place: who I am, the projects I've shipped, the tools I use
 
 <br/>
 
-## ✦ Design System
-
-<div align="center">
-
-![Deep Plum](https://img.shields.io/badge/Deep_Plum-%23512B42-512b42?style=for-the-badge)
-![Orchid](https://img.shields.io/badge/Orchid-%237C4C75-7c4c75?style=for-the-badge)
-![Lavender](https://img.shields.io/badge/Lavender-%23CF9CC8-cf9cc8?style=for-the-badge&labelColor=cf9cc8&color=cf9cc8)
-![Midnight](https://img.shields.io/badge/Midnight-%230F0A0D-0f0a0d?style=for-the-badge)
-
-**Typography:** Syne (headings) · DM Sans (body)
-
-</div>
-
-<br/>
-
 ## ✦ Let's Connect
+
+## 👩 Developer
+
+**Imama Ansari**  
+MERN Stack Web Developer and Designer
 
 Have a project, a brand to design, or an idea that needs to exist? I'd love to hear about it.
 
@@ -109,25 +99,11 @@ Have a project, a brand to design, or an idea that needs to exist? I'd love to h
 
 [![Email](https://img.shields.io/badge/Email-ansariimama@yahoo.com-512b42?style=for-the-badge&logo=gmail&logoColor=cf9cc8&labelColor=0f0a0d)](mailto:ansariimama@yahoo.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-imama--ansari-7c4c75?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0a0d)](https://linkedin.com/in/imama-ansari)
-[![GitHub](https://img.shields.io/badge/GitHub-imama--ansari14-512b42?style=for-the-badge&logo=github&logoColor=cf9cc8&labelColor=0f0a0d)](https://github.com/imama-ansari14)
 [![Instagram](https://img.shields.io/badge/Instagram-webbyimama-7c4c75?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0f0a0d)](https://instagram.com/webbyimama)
 
 <br/>
 
-⭐ If you like this project, consider giving it a star!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:cf9cc8,50:7c4c75,100:512b42&section=footer" alt="footer wave" />
-
 </div>
-
-## 👩‍💻 Developer
-
-**Imama Ansari**  
-MERN Stack Web Developer and Designer
-
-🔗 Instagram: https://instagram.com/webbyimama
-
-🔗 LinkedIn: https://www.linkedin.com/in/imama-ansari-5a604b337
 
 ---
 
@@ -135,3 +111,5 @@ MERN Stack Web Developer and Designer
   
 <p align="center">i hope you like My Projects </p> 
 <p align="center">If you find it useful or inspiring, feel free to ⭐️ the repository and share your feedback.  </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:cf9cc8,50:7c4c75,100:512b42&section=footer" alt="footer wave" />
