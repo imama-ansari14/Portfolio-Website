@@ -8,9 +8,8 @@
 
 <br/>
 
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-webbyimama.vercel.app-cf9cc8?style=for-the-badge&logo=vercel&logoColor=512b42&labelColor=512b42)](https://webbyimama.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-webbyimama.vercel.app-cf9cc8?style=for-the-badge&logo=vercel&logoColor=512b42&labelColor=512b42)]3(https://webbyimama.vercel.app/)
 [![GitHub Stars](https://img.shields.io/github/stars/imama-ansari14/Portfolio-Website?style=for-the-badge&color=7c4c75&labelColor=0f0a0d&logo=github&logoColor=cf9cc8)](https://github.com/imama-ansari14/Portfolio-Website/stargazers)
-[![Last Commit](https://img.shields.io/github/last-commit/imama-ansari14/Portfolio-Website?style=for-the-badge&color=7c4c75&labelColor=0f0a0d&logo=git&logoColor=cf9cc8)](https://github.com/imama-ansari14/Portfolio-Website/commits/main)
 [![Deployed on Vercel](https://img.shields.io/badge/DEPLOYED_ON-Vercel-512b42?style=for-the-badge&logo=vercel&logoColor=cf9cc8&labelColor=0f0a0d)](https://vercel.com)
 
 </div>
@@ -88,9 +87,7 @@ Everything is in one place: who I am, the projects I've shipped, the tools I use
 
 ## ✦ Let's Connect
 
-## 👩 Developer
-
-**Imama Ansari**  
+I am **Imama Ansari**  
 MERN Stack Web Developer and Designer
 
 Have a project, a brand to design, or an idea that needs to exist? I'd love to hear about it.
