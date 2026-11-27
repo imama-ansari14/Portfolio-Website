@@ -8,7 +8,7 @@ import SurveyForm from "../assets/Work/SurveyForm.png";
 import Postagram from "../assets/Work/postagram.png";
 import GlobalTradingHouse from "../assets/Work/Global-Trading.png";
 import Antra from "../assets/Work/Antra.png";
-import Nikkahly from "../assets/Work/nikkahly.png";
+import Nikkahly from "../assets/Work/Nikkahly.png";
 import NikkahlyAdmin from "../assets/Work/Nikkahly-admin.png";
 import Maison from "../assets/Work/maison.png";
 
